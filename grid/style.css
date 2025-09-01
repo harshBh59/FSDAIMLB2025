@@ -1,0 +1,65 @@
+.box{
+  display: grid;
+  grid-template-columns:repeat(3,1fr) ;
+  grid-template-rows: 200px 600px 200px;
+  border: 1px solid red;
+  background-color: rgb(8, 97, 175);
+}
+.box1{
+  height: 400px;
+  width: 300px;
+  /* grid-column-start: 2;
+  grid-column-end: 3;
+  grid-row-start: 1;
+  grid-row-end: 2; */
+  border: 1px dotted blue;
+  background-color: aquamarine;
+}
+.box11{
+  height: 100px;
+  width: 100px;
+  border: 1px solid red;
+  background-color: brown;
+}
+.box12{
+  height: 100px;
+  width: 100px;
+  border: 1px solid gray;
+  background-color: black;
+}
+.box13{
+  height: 100px;
+  width: 100px;
+  border: 1px solid orange;
+  background-color: yellow;
+}
+.box14{
+  height: 100px;
+  width: 100px;
+  border: 1px solid rgb(89, 0, 255);
+  background-color: rgb(42, 149, 165);
+}
+
+.box2{
+  /* height: 400px;
+  width: 300px; */
+  grid-column-start: 2;
+  grid-column-end: 4;
+  grid-row-start: 1;
+  grid-row-end: 2;
+  border: 1px dotted(73, 73, 168);
+  background-color: rgb(88, 145, 126);
+}
+.box3{
+  /* height: 400px;
+  width: 300px; */
+  border: 1px dotted olive;
+  background-color: green;
+}
+.box4{
+  /* height: 400px;
+  width: 300px; */
+  border: 1px dotted rgb(255, 0, 60);
+  background-color: rgb(255, 127, 227);
+}
+
